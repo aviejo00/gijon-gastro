@@ -1,0 +1,231 @@
+[
+  {
+    "nombre": "Restaurante Ciudadela",
+    "precio": "$$$",
+    "direccion": "Calle Capua, 7, 33202 Gijón, Asturias, España",
+    "platos": [
+      "Fabada",
+      "Callos",
+      "Solomillo"
+    ],
+    "estrellas": 5
+  },
+  {
+    "nombre": "Restaurante Mamáguaja",
+    "precio": "$$$",
+    "direccion": "Calle Marqués de San Esteban, 8, 33206 Gijón, Asturias, España",
+    "platos": [
+      "Tartar",
+      "Cecina",
+      "Paletilla de lechazo"
+    ],
+    "estrellas": 4
+  },
+  {
+    "nombre": "La Cestería",
+    "precio": "$$",
+    "direccion": "Calle Gregorio García Jove, 9, 33201 Gijón, Asturias, España",
+    "platos": [
+      "Bocachopo",
+      "Secreto",
+      "Croquetas"
+    ],
+    "estrellas": 4
+  },
+  {
+    "nombre": "El Almacén",
+    "precio": "$$",
+    "direccion": "Calle Begoña, 12, 33201 Gijón, Asturias, España",
+    "platos": [
+      "Tartar de salchichón",
+      "Totopos con pollo",
+      "Pizza de jamón y quesos asturianos"
+    ],
+    "estrellas": 4
+  },
+  {
+    "nombre": "El Lugar del Vino",
+    "precio": "$",
+    "direccion": "Calle Instituto, 19, Gijón, Asturias, España",
+    "platos": [
+      "Embutidos",
+      "Mejillones picantes",
+      "Cebollas rellenas"
+    ],
+    "estrellas": 4
+  },
+  {
+    "nombre": "Bellavista",
+    "precio": "$$$",
+    "direccion": "Avenida de José García Bernardo, 256, 33203 Gijón, Asturias, España",
+    "platos": [
+      "Tacos de bonito (en temporada)",
+      "Solomillo",
+      "Pescado del día"
+    ],
+    "estrellas": 4
+  },
+  {
+    "nombre": "Casa Zabala",
+    "precio": "$$$",
+    "direccion": "Calle Vizconde de Campo Grande, 2, Gijón, Asturias, España",
+    "platos": [
+      "Lubina",
+      "Rollo de bonito (en temporada)",
+      "Arroces"
+    ],
+    "estrellas": 5
+  },
+  {
+    "nombre": "El Recetario de Álex Sampedro",
+    "precio": "$$",
+    "direccion": "Calle Trinidad, 1, 33201 Gijón, Asturias, España",
+    "platos": [
+      "Ensaladilla",
+      "Carrilleras",
+      "Sándwich de oreja"
+    ],
+    "estrellas": 5
+  },
+  {
+    "nombre": "El Pedreru",
+    "precio": "$$",
+    "direccion": "Calle Garcilaso de la Vega, 6, 33202 Gijón, Asturias, España",
+    "platos": [
+      "Pulpo",
+      "Cachopo",
+      "Chipirones fritos"
+    ],
+    "estrellas": 5
+  },
+  {
+    "nombre": "El Cruce",
+    "precio": "$$",
+    "direccion": "Carretera de Deva, 8, La Pontica, Gijón, Asturias, España",
+    "platos": [
+      "Picadillo",
+      "Tortilla",
+      "Pollo al ajillo"
+    ],
+    "estrellas": 4
+  },
+  {
+    "nombre": "La Pampa",
+    "precio": "$$",
+    "direccion": "Plaza de Italia, 2, 33206 Gijón, Asturias, España",
+    "platos": [
+      "Cecina",
+      "Criollo de Angus",
+      "Cortes de carne argentinos"
+    ],
+    "estrellas": 5
+  },
+  {
+    "nombre": "Sancho La Merced",
+    "precio": "$$",
+    "direccion": "Calle de la Merced, 33, 33201 Gijón, Asturias, España",
+    "platos": [
+      "Mollejas",
+      "Chorizo rojo",
+      "Chuletas de cordero"
+    ],
+    "estrellas": 4
+  },
+  {
+    "nombre": "Llumbre",
+    "precio": "$$$",
+    "direccion": "Calle Evaristo Valle, 1, Gijón, Asturias, España",
+    "platos": [
+      "Ensaladilla",
+      "Tartar de tomate",
+      "Entrecot"
+    ],
+    "estrellas": 4
+  },
+  {
+    "nombre": "Carbone",
+    "precio": "$$",
+    "direccion": "Calle Muelle de Oriente, 2, 33201 Gijón, Asturias, España",
+    "platos": [
+      "Pasta carbonara",
+      "Pizza Giorgio",
+      "Lasaña"
+    ],
+    "estrellas": 4
+  },
+  {
+    "nombre": "Boccalino",
+    "precio": "$$",
+    "direccion": "Calle Capua, 14, 33202 Gijón, Asturias, España",
+    "platos": [
+      "Pizza Bismark",
+      "Lasaña",
+      "Risotto de pollo al curry"
+    ],
+    "estrellas": 4
+  },
+  {
+    "nombre": "La Doña",
+    "precio": "$$",
+    "direccion": "Avenida de Portugal, 24, 33207 Gijón, Asturias, España",
+    "platos": [
+      "Tacos de cochinita",
+      "Totopos con pollo",
+      "Fajitas"
+    ],
+    "estrellas": 5
+  },
+  {
+    "nombre": "Gloria",
+    "precio": "$$",
+    "direccion": "Plaza Florencio Rodríguez, 3, 33206 Gijón, Asturias, España",
+    "platos": [
+      "Croquetas",
+      "Tortilla",
+      "Arroz con pitu"
+    ],
+    "estrellas": 4
+  },
+  {
+    "nombre": "La Cacharrería",
+    "precio": "$$",
+    "direccion": "Calle Uría, 9, 33202 Gijón, Asturias, España",
+    "platos": [
+      "Pulpo",
+      "Brioche de langostinos",
+      "Pan bao de carrillera"
+    ],
+    "estrellas": 5
+  },
+  {
+    "nombre": "Kausa",
+    "precio": "$$",
+    "direccion": "Calle Santa Doradía, 5, Gijón, Asturias, España",
+    "platos": [
+      "Gyozas",
+      "Nigiri de atún",
+      "Nigiri de salmón"
+    ],
+    "estrellas": 4
+  },
+  {
+    "nombre": "Casa Gabriel",
+    "precio": "$$$",
+    "direccion": "Calle Fernando Villaamil, 3, 33202 Gijón, Asturias, España",
+    "platos": [
+      "Pescados y marisco según menú"
+    ],
+    "estrellas": 4
+  },
+  {
+    "nombre": "Vicente Crespo",
+    "precio": "$$$",
+    "direccion": "Calle Periodista Adeflor, 3, 33205 Gijón, Asturias, España",
+    "platos": [
+      "Croquetas",
+      "Pescados (todos)",
+      "Solomillo"
+    ],
+    "estrellas": 5
+  }
+]

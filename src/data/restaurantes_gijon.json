@@ -1,0 +1,378 @@
+[
+  {
+    "id": "restaurante-ciudadela",
+    "nombre": "Restaurante Ciudadela",
+    "precio": "$$$",
+    "direccion": "Calle Capua, 7, 33202 Gijón, Asturias, España",
+    "platos": [
+      "Fabada",
+      "Callos",
+      "Solomillo"
+    ],
+    "estrellas": 5,
+    "latitud": 43.541456931951,
+    "longitud": -5.6585016640015,
+    "fuenteDireccion": "https://opendata.gijon.es/descargar.php?id=810&tipo=JSON",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=810&tipo=JSON",
+    "fechaVerificacion": "2026-12-11",
+    "fuentePrecio": "Estimación del catálogo original del autor"
+  },
+  {
+    "id": "restaurante-mamaguaja",
+    "nombre": "Restaurante Mamáguaja",
+    "precio": "$$$",
+    "direccion": "Calle Marqués de San Esteban, 8, 33206 Gijón, Asturias, España",
+    "platos": [
+      "Tartar",
+      "Cecina",
+      "Paletilla de lechazo"
+    ],
+    "estrellas": 4,
+    "latitud": 43.543039653711666,
+    "longitud": -5.66594068992095,
+    "fuenteDireccion": "https://mamaguaja.com/home/",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=33&tipo=JSON",
+    "fechaVerificacion": "2026-12-11",
+    "fuentePrecio": "Estimación del catálogo original del autor"
+  },
+  {
+    "id": "la-cesteria",
+    "nombre": "La Cestería",
+    "precio": "$$",
+    "direccion": "Calle Gregorio García Jove, 9, 33201 Gijón, Asturias, España",
+    "platos": [
+      "Bocachopo",
+      "Secreto",
+      "Croquetas"
+    ],
+    "estrellas": 4,
+    "latitud": 43.54634645029686,
+    "longitud": -5.661845865860116,
+    "fuenteDireccion": "https://www.tripadvisor.es/Restaurant_Review-g187451-d12630107-Reviews-La_Cesteria-Gijon_Asturias.html",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=33&tipo=JSON",
+    "fechaVerificacion": "2026-12-11",
+    "fuentePrecio": "Estimación del catálogo original del autor"
+  },
+  {
+    "id": "el-almacen",
+    "nombre": "El Almacén",
+    "precio": "$$",
+    "direccion": "Calle Begoña, 12, 33201 Gijón, Asturias, España",
+    "platos": [
+      "Tartar de salchichón",
+      "Totopos con pollo",
+      "Pizza de jamón y quesos asturianos"
+    ],
+    "estrellas": 4,
+    "latitud": 43.542840294824245,
+    "longitud": -5.663187978421296,
+    "fuenteDireccion": "https://www.tripadvisor.co.uk/Restaurant_Review-g187451-d18758035-Reviews-El_Almacen-Gijon_Asturias.html",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=33&tipo=JSON",
+    "fechaVerificacion": "2026-12-11",
+    "fuentePrecio": "Estimación del catálogo original del autor"
+  },
+  {
+    "id": "el-lugar-del-vino",
+    "nombre": "El Lugar del Vino",
+    "precio": "$",
+    "direccion": "Calle Instituto, 19, Gijón, Asturias, España",
+    "platos": [
+      "Embutidos",
+      "Mejillones picantes",
+      "Cebollas rellenas"
+    ],
+    "estrellas": 4,
+    "latitud": 43.54289211001433,
+    "longitud": -5.662753062189616,
+    "fuenteDireccion": "https://aprendizdelvino.com/parroquias/lugar-del-vino/",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=33&tipo=JSON",
+    "fechaVerificacion": "2026-12-11",
+    "fuentePrecio": "Estimación del catálogo original del autor"
+  },
+  {
+    "id": "bellavista",
+    "nombre": "Bellavista",
+    "precio": "$$$",
+    "direccion": "Avenida de José García Bernardo, 256, 33203 Gijón, Asturias, España",
+    "platos": [
+      "Tacos de bonito (en temporada)",
+      "Solomillo",
+      "Pescado del día"
+    ],
+    "estrellas": 4,
+    "latitud": 43.543292294187,
+    "longitud": -5.6455841453858,
+    "fuenteDireccion": "https://opendata.gijon.es/descargar.php?id=810&tipo=JSON",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=810&tipo=JSON",
+    "fechaVerificacion": "2026-12-11",
+    "fuentePrecio": "Estimación del catálogo original del autor"
+  },
+  {
+    "id": "casa-zabala",
+    "nombre": "Casa Zabala",
+    "precio": "$$$",
+    "direccion": "Calle Vizconde de Campo Grande, 2, Gijón, Asturias, España",
+    "platos": [
+      "Lubina",
+      "Rollo de bonito (en temporada)",
+      "Arroces"
+    ],
+    "estrellas": 5,
+    "latitud": 43.54599806821488,
+    "longitud": -5.663000397184581,
+    "fuenteDireccion": "https://otea.es/pdfs/ANUALES_2026.pdf#page=13",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=33&tipo=JSON",
+    "fechaVerificacion": "2026-12-11",
+    "fuentePrecio": "Estimación del catálogo original del autor"
+  },
+  {
+    "id": "el-recetario-de-alex-sampedro",
+    "nombre": "El Recetario de Álex Sampedro",
+    "precio": "$$",
+    "direccion": "Calle Trinidad, 1, 33201 Gijón, Asturias, España",
+    "platos": [
+      "Ensaladilla",
+      "Carrilleras",
+      "Sándwich de oreja"
+    ],
+    "estrellas": 5,
+    "latitud": 43.54465555344417,
+    "longitud": -5.66306051818579,
+    "fuenteDireccion": "https://www.elrecetariodealex.com/",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=33&tipo=JSON",
+    "fechaVerificacion": "2026-12-11",
+    "fuentePrecio": "Estimación del catálogo original del autor"
+  },
+  {
+    "id": "el-pedreru",
+    "nombre": "El Pedreru",
+    "precio": "$$",
+    "direccion": "Calle Garcilaso de la Vega, 6, 33202 Gijón, Asturias, España",
+    "platos": [
+      "Pulpo",
+      "Cachopo",
+      "Chipirones fritos"
+    ],
+    "estrellas": 5,
+    "latitud": 43.53908350676025,
+    "longitud": -5.6554668985880445,
+    "fuenteDireccion": "https://lallinguallambiona.com/2024/05/21/de-sidras-por-gijon-el-pedreru/",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=33&tipo=JSON",
+    "fechaVerificacion": "2026-12-11",
+    "fuentePrecio": "Estimación del catálogo original del autor"
+  },
+  {
+    "id": "el-cruce",
+    "nombre": "El Cruce",
+    "precio": "$$",
+    "direccion": "Carretera de Deva, 8, La Pontica, Gijón, Asturias, España",
+    "platos": [
+      "Picadillo",
+      "Tortilla",
+      "Pollo al ajillo"
+    ],
+    "estrellas": 4,
+    "latitud": 43.516331740136,
+    "longitud": -5.6044283302613,
+    "fuenteDireccion": "https://opendata.gijon.es/descargar.php?id=810&tipo=JSON",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=810&tipo=JSON",
+    "fechaVerificacion": "2026-12-11",
+    "fuentePrecio": "Estimación del catálogo original del autor"
+  },
+  {
+    "id": "la-pampa",
+    "nombre": "La Pampa",
+    "precio": "$$",
+    "direccion": "Plaza de Italia, 2, 33206 Gijón, Asturias, España",
+    "platos": [
+      "Cecina",
+      "Criollo de Angus",
+      "Cortes de carne argentinos"
+    ],
+    "estrellas": 5,
+    "latitud": 43.543092937457466,
+    "longitud": -5.664550452687805,
+    "fuenteDireccion": "https://www.foodyas.com/ES/Gij%C3%B3n/707686939092228/La-Pampa-Parrilla",
+    "fuenteCoordenadas": "https://www.catastro.hacienda.gob.es/INSPIRE/Addresses/52/52024-GIJON/A.ES.SDGC.AD.52024.zip",
+    "fechaVerificacion": "2026-12-11",
+    "fuentePrecio": "Estimación del catálogo original del autor"
+  },
+  {
+    "id": "sancho-la-merced",
+    "nombre": "Sancho La Merced",
+    "precio": "$$",
+    "direccion": "Calle de la Merced, 33, 33201 Gijón, Asturias, España",
+    "platos": [
+      "Mollejas",
+      "Chorizo rojo",
+      "Chuletas de cordero"
+    ],
+    "estrellas": 4,
+    "latitud": 43.54057074184531,
+    "longitud": -5.661455462915917,
+    "fuenteDireccion": "https://www.mesonsancho.com/sancho-la-merced",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=33&tipo=JSON",
+    "fechaVerificacion": "2026-12-11",
+    "fuentePrecio": "Estimación del catálogo original del autor"
+  },
+  {
+    "id": "llumbre",
+    "nombre": "Llumbre",
+    "precio": "$$$",
+    "direccion": "Calle Evaristo Valle, 1, Gijón, Asturias, España",
+    "platos": [
+      "Ensaladilla",
+      "Tartar de tomate",
+      "Entrecot"
+    ],
+    "estrellas": 4,
+    "latitud": 43.537913846427,
+    "longitud": -5.6519569044388,
+    "fuenteDireccion": "https://opendata.gijon.es/descargar.php?id=810&tipo=JSON",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=810&tipo=JSON",
+    "fechaVerificacion": "2026-12-11",
+    "fuentePrecio": "Estimación del catálogo original del autor"
+  },
+  {
+    "id": "carbone",
+    "nombre": "Carbone",
+    "precio": "$$",
+    "direccion": "Calle Muelle de Oriente, 2, 33201 Gijón, Asturias, España",
+    "platos": [
+      "Pasta carbonara",
+      "Pizza Giorgio",
+      "Lasaña"
+    ],
+    "estrellas": 4,
+    "latitud": 43.54461202315352,
+    "longitud": -5.663966851737245,
+    "fuenteDireccion": "https://carbonegijon.com/reservas-y-contacto/",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=33&tipo=JSON",
+    "fechaVerificacion": "2026-12-11",
+    "fuentePrecio": "Estimación del catálogo original del autor"
+  },
+  {
+    "id": "boccalino",
+    "nombre": "Boccalino",
+    "precio": "$$",
+    "direccion": "Calle Capua, 14, 33202 Gijón, Asturias, España",
+    "platos": [
+      "Pizza Bismark",
+      "Lasaña",
+      "Risotto de pollo al curry"
+    ],
+    "estrellas": 4,
+    "latitud": 43.540586739127,
+    "longitud": -5.6583747267723,
+    "fuenteDireccion": "https://opendata.gijon.es/descargar.php?id=810&tipo=JSON",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=810&tipo=JSON",
+    "fechaVerificacion": "2026-12-11",
+    "fuentePrecio": "Estimación del catálogo original del autor"
+  },
+  {
+    "id": "la-dona",
+    "nombre": "La Doña",
+    "precio": "$$",
+    "direccion": "Avenida de Portugal, 24, 33207 Gijón, Asturias, España",
+    "platos": [
+      "Tacos de cochinita",
+      "Totopos con pollo",
+      "Fajitas"
+    ],
+    "estrellas": 5,
+    "latitud": 43.53866561897027,
+    "longitud": -5.669509006473377,
+    "fuenteDireccion": "https://lallinguallambiona.com/2024/08/20/la-dona-y-que-viva-mexico/",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=33&tipo=JSON",
+    "fechaVerificacion": "2026-12-11",
+    "fuentePrecio": "Estimación del catálogo original del autor"
+  },
+  {
+    "id": "gloria",
+    "nombre": "Gloria",
+    "precio": "$$",
+    "direccion": "Plaza Florencio Rodríguez, 3, 33206 Gijón, Asturias, España",
+    "platos": [
+      "Croquetas",
+      "Tortilla",
+      "Arroz con pitu"
+    ],
+    "estrellas": 4,
+    "latitud": 43.542446848495,
+    "longitud": -5.6635211205338,
+    "fuenteDireccion": "https://opendata.gijon.es/descargar.php?id=810&tipo=JSON",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=810&tipo=JSON",
+    "fechaVerificacion": "2026-12-11",
+    "fuentePrecio": "Estimación del catálogo original del autor"
+  },
+  {
+    "id": "la-cacharreria",
+    "nombre": "La Cacharrería",
+    "precio": "$$",
+    "direccion": "Calle Uría, 9, 33202 Gijón, Asturias, España",
+    "platos": [
+      "Pulpo",
+      "Brioche de langostinos",
+      "Pan bao de carrillera"
+    ],
+    "estrellas": 5,
+    "latitud": 43.53917285606209,
+    "longitud": -5.656609620769966,
+    "fuenteDireccion": "https://www.guiarepsol.com/es/fichas/solete/la-cacharreria-327108/",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=33&tipo=JSON",
+    "fechaVerificacion": "2026-12-11",
+    "fuentePrecio": "Estimación del catálogo original del autor"
+  },
+  {
+    "id": "kausa",
+    "nombre": "Kausa",
+    "precio": "$$",
+    "direccion": "Calle Santa Doradía, 5, Gijón, Asturias, España",
+    "platos": [
+      "Gyozas",
+      "Nigiri de atún",
+      "Nigiri de salmón"
+    ],
+    "estrellas": 4,
+    "latitud": 43.538943432081616,
+    "longitud": -5.657222522572511,
+    "fuenteDireccion": "https://kausataberna.com/",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=33&tipo=JSON",
+    "fechaVerificacion": "2026-12-11",
+    "fuentePrecio": "Estimación del catálogo original del autor"
+  },
+  {
+    "id": "casa-gabriel",
+    "nombre": "Casa Gabriel",
+    "precio": "$$$",
+    "direccion": "Calle Fernando Villaamil, 3, 33202 Gijón, Asturias, España",
+    "platos": [
+      "Pescados y marisco según menú"
+    ],
+    "estrellas": 4,
+    "latitud": 43.538121918275486,
+    "longitud": -5.656416562433491,
+    "fuenteDireccion": "https://restaurantesengijon.com/sitio/casa-gabriel-2/",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=33&tipo=JSON",
+    "fechaVerificacion": "2026-12-11",
+    "fuentePrecio": "Estimación del catálogo original del autor"
+  },
+  {
+    "id": "vicente-crespo",
+    "nombre": "Vicente Crespo",
+    "precio": "$$$",
+    "direccion": "Calle Periodista Adeflor, 3, 33205 Gijón, Asturias, España",
+    "platos": [
+      "Croquetas",
+      "Pescados (todos)",
+      "Solomillo"
+    ],
+    "estrellas": 5,
+    "latitud": 43.537783123275,
+    "longitud": -5.6623399051018,
+    "fuenteDireccion": "https://opendata.gijon.es/descargar.php?id=810&tipo=JSON",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=810&tipo=JSON",
+    "fechaVerificacion": "2026-12-11",
+    "fuentePrecio": "Estimación del catálogo original del autor"
+  }
+]
