@@ -230,6 +230,7 @@ footer span,
   padding-top: 21px;
 }
 .filterbar {
+  flex-wrap: wrap;
   gap: 12px;
   padding-bottom: 19px;
   border-bottom: 1px solid var(--line);
@@ -277,6 +278,24 @@ footer span,
 }
 .filter-group {
   gap: 10px;
+}
+.cuisine-filter select {
+  min-height: 44px;
+  max-width: 100%;
+  padding: 0 8px;
+  border: 1px solid #d3d5ca;
+  border-radius: 7px;
+  background: var(--surface);
+  font-size: 13px;
+  font-weight: 600;
+}
+.cuisine,
+.detail-cuisine {
+  font-size: 13px;
+  color: var(--green);
+}
+.detail-cuisine {
+  margin-bottom: 12px;
 }
 .filter {
   position: relative;

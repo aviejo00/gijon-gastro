@@ -4,9 +4,10 @@ export interface Filters {
   query: string;
   min: number;
   prices: Precio[];
+  cuisine: string;
   sort: Sort;
 }
-export const defaults: Filters = { query: "", min: 0, prices: [], sort: "score" };
+export const defaults: Filters = { query: "", min: 0, prices: [], cuisine: "", sort: "score" };
 const collator = new Intl.Collator("es", { sensitivity: "base" });
 export function filterRestaurants(rows: Restaurante[], filters: Filters) {
   const needle = normalize(filters.query);
@@ -14,8 +15,11 @@ export function filterRestaurants(rows: Restaurante[], filters: Filters) {
     .filter(
       (r) =>
         r.estrellas >= filters.min &&
+        (!filters.cuisine || r.tiposCocina?.includes(filters.cuisine)) &&
         (!filters.prices.length || filters.prices.includes(r.precio)) &&
-        [r.nombre, r.direccion, ...r.platos].some((v) => normalize(v).includes(needle)),
+        [r.nombre, r.direccion, ...r.platos, ...(r.tiposCocina ?? [])].some((v) =>
+          normalize(v).includes(needle),
+        ),
     )
     .sort((a, b) => {
       const nameOrder = collator.compare(a.nombre, b.nombre);

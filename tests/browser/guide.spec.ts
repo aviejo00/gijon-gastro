@@ -30,7 +30,7 @@ for (const width of [360, 390, 768, 1440]) {
     if (width <= 800) await page.getByRole("button", { name: "Lista", exact: true }).click();
     await expect(page.locator(".card")).toHaveCount(count);
     await page.locator(".card").first().click();
-    await expect(page.getByRole("heading", { name: "Qué pedir" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Mis recomendaciones" })).toBeVisible();
     await expect(page).toHaveURL(/restaurante=/);
     if (width <= 800) await page.getByRole("button", { name: "Mapa", exact: true }).click();
     await expect(page.locator(".detail")).toBeVisible();
@@ -72,6 +72,21 @@ test("ficha compartida, filtros, selección desde el mapa y fallo de teselas", a
   await page.goto("./?restaurante=desconocido");
   await expect(page.locator(".detail")).toHaveCount(0);
   await expect(page.locator(".card")).toHaveCount(catalog.length);
+});
+test("filtrar por tipo de comida actualiza la lista, el mapa y la ficha", async ({ page }) => {
+  await page.goto("./");
+  const cuisine = page.getByRole("combobox", { name: "Tipo de comida" });
+  await cuisine.selectOption("Italiana");
+  const italian = catalog.filter((r) => r.tiposCocina.includes("Italiana"));
+  await expect(page.locator(".card")).toHaveCount(italian.length);
+  await expect(page.locator(".pin-wrap")).toHaveCount(italian.length);
+  await page.locator(".card").first().click();
+  await expect(page.locator(".detail-cuisine a")).toHaveText("Italiana");
+  await cuisine.selectOption("Mexicana");
+  await expect(page.locator(".detail")).toHaveCount(0);
+  await expect(page.locator(".card-title")).toHaveText("La Doña");
+  await page.getByRole("button", { name: "Limpiar filtros" }).click();
+  await expect(page.locator(".card .cuisine")).toHaveCount(catalog.length);
 });
 test("el listado sigue operativo si falla la descarga de Leaflet", async ({ page }) => {
   await page.route("**/assets/RestaurantMap-*.js", (route) => route.abort());

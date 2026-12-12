@@ -55,6 +55,12 @@ export function RestaurantCard({
         <i />
         <Price value={r.precio} />
       </span>
+      {r.tiposCocina && (
+        <span className="cuisine">
+          <span className="sr">Tipo de comida: </span>
+          {r.tiposCocina.join(" · ")}
+        </span>
+      )}
       <span className="address">
         <MapPin size={14} />
         {r.direccion.replace(/, (?:\d{5} )?Gijón, Asturias, España$/, "")}
@@ -105,6 +111,19 @@ export function Detail({ r, onClose }: { r: Restaurante; onClose: () => void }) 
         </button>
       </div>
       <h2>{r.nombre}</h2>
+      {r.tiposCocina && (
+        <p className="detail-cuisine">
+          Tipo de comida ·{" "}
+          <a
+            href={r.fuenteCocina}
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Consultar la fuente del tipo de comida"
+          >
+            {r.tiposCocina.join(" · ")}
+          </a>
+        </p>
+      )}
       <div className="detail-meta">
         <div>
           <small>Mi valoración</small>
@@ -124,7 +143,7 @@ export function Detail({ r, onClose }: { r: Restaurante; onClose: () => void }) 
           Ubicación pendiente de verificar. Confirma la dirección antes de ir.
         </p>
       )}
-      <h3>Qué pedir</h3>
+      <h3>Mis recomendaciones</h3>
       <ul>
         {r.platos.map((dish) => (
           <li key={dish}>{dish}</li>

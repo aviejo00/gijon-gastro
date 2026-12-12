@@ -31,6 +31,9 @@ import { Detail, RestaurantCard } from "./components/Restaurant";
 import MapCredits from "./components/MapCredits";
 
 const rows = validate(data);
+const cuisines = [...new Set(rows.flatMap((r) => r.tiposCocina ?? []))].sort((a, b) =>
+  a.localeCompare(b, "es"),
+);
 const RestaurantMap = lazy(() => import("./components/RestaurantMap"));
 const fromUrl = () =>
   rows.find((r) => r.id === new URL(location.href).searchParams.get("restaurante")) ?? null;
@@ -135,7 +138,7 @@ export default function App() {
     <div className="empty">
       <SearchX size={32} />
       <h3>Sin resultados</h3>
-      <p>Prueba con otro nombre, plato o dirección.</p>
+      <p>Prueba con otra búsqueda o cambia los filtros.</p>
       <button type="button" onClick={() => changeFilters(defaults)}>
         Limpiar filtros
       </button>
@@ -187,7 +190,7 @@ export default function App() {
         </div>
       </section>
       <main className="frame content">
-        <FilterBar value={filters} onChange={changeFilters} />
+        <FilterBar value={filters} cuisines={cuisines} onChange={changeFilters} />
         <div className="mobile-tools">
           <div className="switch">
             <button type="button" aria-pressed={view === "map"} onClick={() => setView("map")}>

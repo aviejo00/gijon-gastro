@@ -42,6 +42,9 @@ describe("Validación del catálogo", () => {
     { precio: "€" },
     { platos: null },
     { platos: [4] },
+    { tiposCocina: ["Italiana"] },
+    { tiposCocina: [], fuenteCocina: "https://example.org/carta" },
+    { tiposCocina: ["Italiana"], fuenteCocina: "javascript:alert(1)" },
     { estrellas: NaN },
     { estrellas: -0.1 },
     { estrellas: 6 },
@@ -72,6 +75,18 @@ describe("Validación del catálogo", () => {
   });
 });
 describe("Filtros", () => {
+  it("encuentra una cocina por texto o categoría y la combina con precio y valoración", () => {
+    const carta = {
+      ...base,
+      tiposCocina: ["Fusión", "Japonesa"],
+      fuenteCocina: "https://example.org/carta",
+    };
+    const locales = validate([base, carta, { ...carta, precio: "$$", estrellas: 5 }]);
+    expect(filterRestaurants(locales, { ...defaults, query: "FUSION" })).toHaveLength(2);
+    expect(
+      filterRestaurants(locales, { ...defaults, cuisine: "Japonesa", prices: ["$$"], min: 5 }),
+    ).toEqual([locales[2]]);
+  });
   it("normaliza Unicode y busca por los tres campos", () => {
     expect(normalize("  TA\u0301RTAR ")).toBe("tartar");
     for (const query of ["TÁRTAR", "tartar", "DEL MAR"])

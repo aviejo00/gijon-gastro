@@ -6,6 +6,8 @@ export interface Restaurante {
   precio: Precio;
   direccion: string;
   platos: string[];
+  tiposCocina?: string[];
+  fuenteCocina?: string;
   estrellas: number;
   latitud?: number | null;
   longitud?: number | null;
@@ -36,6 +38,16 @@ export function validate(data: unknown): Restaurante[] {
     requireField(hasText(row.nombre) && hasText(row.direccion), "nombre y dirección");
     requireField(prices.includes(row.precio), "precio");
     requireField(Array.isArray(row.platos) && row.platos.every(hasText), "platos");
+    if (row.tiposCocina !== undefined || row.fuenteCocina !== undefined) {
+      requireField(
+        Array.isArray(row.tiposCocina) &&
+          row.tiposCocina.length > 0 &&
+          row.tiposCocina.every(hasText) &&
+          new Set(row.tiposCocina).size === row.tiposCocina.length,
+        "tipos de cocina",
+      );
+      requireField(hasText(row.fuenteCocina), "fuente de cocina");
+    }
     requireField(inRange(row.estrellas, 0, 5), "estrellas");
     if (row.id !== undefined) {
       requireField(
@@ -47,7 +59,7 @@ export function validate(data: unknown): Restaurante[] {
     for (const key of ["comentario", "fuentePrecio", "fuenteCoordenadas", "fuenteDireccion"]) {
       requireField(row[key] === undefined || hasText(row[key]), key);
     }
-    for (const key of ["fuenteCoordenadas", "fuenteDireccion"]) {
+    for (const key of ["fuenteCoordenadas", "fuenteDireccion", "fuenteCocina"]) {
       requireField(
         row[key] === undefined ||
           (URL.canParse(row[key]) && /^https?:$/.test(new URL(row[key]).protocol)),

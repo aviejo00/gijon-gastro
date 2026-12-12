@@ -4,9 +4,10 @@ import { prices, score } from "../lib/catalog";
 import { defaults, type Filters } from "../lib/filters";
 interface Props {
   value: Filters;
+  cuisines: string[];
   onChange: (v: Filters) => void;
 }
-export default function FilterBar({ value, onChange }: Props) {
+export default function FilterBar({ value, cuisines, onChange }: Props) {
   const [open, setOpen] = useState<"min" | "price" | null>(null);
   const panel = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -27,7 +28,9 @@ export default function FilterBar({ value, onChange }: Props) {
       document.removeEventListener("keydown", key);
     };
   }, [open]);
-  const active = Boolean(value.min || value.query || value.prices.length || value.sort !== "score");
+  const active = Boolean(
+    value.min || value.query || value.cuisine || value.prices.length || value.sort !== "score",
+  );
   return (
     <section id="filtros" className="filterbar" aria-label="Búsqueda y filtros">
       <label className="search">
@@ -36,7 +39,7 @@ export default function FilterBar({ value, onChange }: Props) {
         <input
           type="search"
           value={value.query}
-          placeholder="Buscar por nombre, plato o dirección…"
+          placeholder="Buscar por nombre, cocina, plato o dirección…"
           onChange={(e) => onChange({ ...value, query: e.target.value })}
         />
       </label>
@@ -106,6 +109,20 @@ export default function FilterBar({ value, onChange }: Props) {
           )}
         </div>
       </div>
+      <label className="cuisine-filter">
+        <span className="sr">Tipo de comida</span>
+        <select
+          value={value.cuisine}
+          onChange={(e) => onChange({ ...value, cuisine: e.target.value })}
+        >
+          <option value="">Tipo de comida · Todos</option>
+          {cuisines.map((type) => (
+            <option key={type} value={type}>
+              {type}
+            </option>
+          ))}
+        </select>
+      </label>
       <button
         type="button"
         className="reset"
