@@ -58,7 +58,9 @@ test("ficha compartida, filtros, selección desde el mapa y fallo de teselas", a
   await page.getByRole("button", { name: "Valoración", exact: true }).click();
   await page.getByRole("radio", { name: "5 estrellas", exact: true }).check();
   await page.keyboard.press("Escape");
-  const expected = catalog.filter((r) => r.precio === "$$" && r.estrellas === 5);
+  const expected = catalog.filter(
+    (r) => (r.precio === "$$" || r.precioMaximo === "$$") && r.estrellas === 5,
+  );
   await expect(page.locator(".pin-wrap")).toHaveCount(expected.length);
   await expect(page.locator(".card")).toHaveCount(expected.length);
   await page.getByRole("button", { name: "Ver todos" }).click();
@@ -81,10 +83,20 @@ test("filtrar por tipo de comida actualiza la lista, el mapa y la ficha", async 
   await expect(page.locator(".card")).toHaveCount(italian.length);
   await expect(page.locator(".pin-wrap")).toHaveCount(italian.length);
   await page.locator(".card").first().click();
-  await expect(page.locator(".detail-cuisine a")).toHaveText("Italiana");
+  await expect(page.locator(".detail-cuisine a")).toContainText("Italiana");
   await cuisine.selectOption("Mexicana");
   await expect(page.locator(".detail")).toHaveCount(0);
   await expect(page.locator(".card-title")).toHaveText("La Doña");
+  await cuisine.selectOption("De autor");
+  await expect(page.locator("#card-la-cacharreria .cuisine")).toContainText("Fusión · De autor");
+  await page.locator("#card-el-medio-lleno").click();
+  await expect(page.locator(".detail-cuisine")).toContainText("De autor");
+  await expect(page.locator(".detail-cuisine a")).toHaveCount(0);
+  await expect(page.locator(".detail .price")).toHaveText("$$–$$$");
+  await cuisine.selectOption("Mediterránea");
+  await expect(page.locator("#card-restaurante-ciudadela .cuisine")).toContainText(
+    "Mediterránea · Europea",
+  );
   await page.getByRole("button", { name: "Limpiar filtros" }).click();
   await expect(page.locator(".card .cuisine")).toHaveCount(catalog.length);
 });

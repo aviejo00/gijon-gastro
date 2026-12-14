@@ -15,7 +15,8 @@ export function Rating({ value }: { value: number }) {
     </span>
   );
 }
-export function Price({ value }: { value: Restaurante["precio"] }) {
+export function Price({ r }: { r: Restaurante }) {
+  const value = r.precioMaximo ? `${r.precio}–${r.precioMaximo}` : r.precio;
   return value ? (
     <span
       className="price"
@@ -53,7 +54,7 @@ export function RestaurantCard({
       <span className="card-meta">
         <Rating value={r.estrellas} />
         <i />
-        <Price value={r.precio} />
+        <Price r={r} />
       </span>
       {r.tiposCocina && (
         <span className="cuisine">
@@ -114,14 +115,18 @@ export function Detail({ r, onClose }: { r: Restaurante; onClose: () => void }) 
       {r.tiposCocina && (
         <p className="detail-cuisine">
           Tipo de comida ·{" "}
-          <a
-            href={r.fuenteCocina}
-            target="_blank"
-            rel="noopener noreferrer"
-            title="Consultar la fuente del tipo de comida"
-          >
-            {r.tiposCocina.join(" · ")}
-          </a>
+          {r.fuenteCocina === "Autor" ? (
+            r.tiposCocina.join(" · ")
+          ) : (
+            <a
+              href={r.fuenteCocina}
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Consultar la fuente del tipo de comida"
+            >
+              {r.tiposCocina.join(" · ")}
+            </a>
+          )}
         </p>
       )}
       <div className="detail-meta">
@@ -131,7 +136,7 @@ export function Detail({ r, onClose }: { r: Restaurante; onClose: () => void }) 
         </div>
         <div>
           <small>Precio orientativo</small>
-          <Price value={r.precio} />
+          <Price r={r} />
         </div>
       </div>
       <p className="address">

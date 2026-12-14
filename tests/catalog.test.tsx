@@ -40,6 +40,8 @@ describe("Validación del catálogo", () => {
     { nombre: "" },
     { direccion: " " },
     { precio: "€" },
+    { precio: "$$", precioMaximo: "$" },
+    { precio: null, precioMaximo: "$$" },
     { platos: null },
     { platos: [4] },
     { tiposCocina: ["Italiana"] },
@@ -75,6 +77,21 @@ describe("Validación del catálogo", () => {
   });
 });
 describe("Filtros", () => {
+  it("incluye un rango en sus dos niveles de precio y lo ordena entre ambos", () => {
+    const items = validate([
+      { ...base, precio: "$$" },
+      { ...base, precio: "$", precioMaximo: "$$" },
+      { ...base, precio: "$" },
+    ]);
+    expect(filterRestaurants(items, { ...defaults, prices: ["$"] })).toContain(items[1]);
+    expect(filterRestaurants(items, { ...defaults, prices: ["$$"] })).toContain(items[1]);
+    expect(filterRestaurants(items, { ...defaults, prices: ["$$$", null] })).toHaveLength(0);
+    expect(filterRestaurants(items, { ...defaults, sort: "price" })).toEqual([
+      items[2],
+      items[1],
+      items[0],
+    ]);
+  });
   it("encuentra una cocina por texto o categoría y la combina con precio y valoración", () => {
     const carta = {
       ...base,

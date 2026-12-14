@@ -1,8 +1,8 @@
 [
   {
     "id": "restaurante-ciudadela",
-    "tiposCocina": ["Asturiana"],
-    "fuenteCocina": "https://www.visitagijon.es/contactos/restaurante-ciudadela/",
+    "tiposCocina": ["Mediterránea", "Europea"],
+    "fuenteCocina": "https://www.tripadvisor.es/Restaurant_Review-g187451-d809345-Reviews-Restaurante_Ciudadela-Gijon_Asturias.html",
     "nombre": "Restaurante Ciudadela",
     "precio": "$$$",
     "direccion": "Calle Capua, 7, 33202 Gijón, Asturias, España",
@@ -21,8 +21,8 @@
   },
   {
     "id": "restaurante-mamaguaja",
-    "tiposCocina": ["Asturiana", "Carnes y parrilla"],
-    "fuenteCocina": "https://mamaguaja.com/cocina-y-carta/",
+    "tiposCocina": ["Mediterránea", "Española"],
+    "fuenteCocina": "https://www.tripadvisor.es/Restaurant_Review-g187451-d17288208-Reviews-MamaGuaja-Gijon_Asturias.html",
     "nombre": "Restaurante Mamáguaja",
     "precio": "$$$",
     "direccion": "Calle Marqués de San Esteban, 8, 33206 Gijón, Asturias, España",
@@ -41,7 +41,7 @@
   },
   {
     "id": "la-cesteria",
-    "tiposCocina": ["Bocadillos y pizzas"],
+    "tiposCocina": ["Española"],
     "fuenteCocina": "https://www.tripadvisor.es/Restaurant_Review-g187451-d12630107-Reviews-La_Cesteria-Gijon_Asturias.html",
     "nombre": "La Cestería",
     "precio": "$$",
@@ -61,8 +61,8 @@
   },
   {
     "id": "el-almacen",
-    "tiposCocina": ["Tapas y raciones"],
-    "fuenteCocina": "https://es.restaurantguru.com/El-Almacen-Gijon",
+    "tiposCocina": ["Española"],
+    "fuenteCocina": "https://www.tripadvisor.es/Restaurant_Review-g187451-d18758035-Reviews-El_Almacen-Gijon_Asturias.html",
     "nombre": "El Almacén",
     "precio": "$$",
     "direccion": "Calle Begoña, 12, 33201 Gijón, Asturias, España",
@@ -81,8 +81,8 @@
   },
   {
     "id": "el-lugar-del-vino",
-    "tiposCocina": ["Tapas y raciones"],
-    "fuenteCocina": "https://gijonea.com/vinotecas/lugar-del-vino/",
+    "tiposCocina": ["Española", "Vinoteca"],
+    "fuenteCocina": "https://www.tripadvisor.es/Restaurant_Review-g187451-d21198542-Reviews-Lugar_Del_Vino_Gijon-Gijon_Asturias.html",
     "nombre": "El Lugar del Vino",
     "precio": "$",
     "direccion": "Calle Instituto, 19, Gijón, Asturias, España",
@@ -101,8 +101,8 @@
   },
   {
     "id": "bellavista",
-    "tiposCocina": ["Asturiana", "De autor"],
-    "fuenteCocina": "https://bellavista-gijon.com/cocina-y-carta/",
+    "tiposCocina": ["Mediterránea", "Europea"],
+    "fuenteCocina": "https://www.tripadvisor.es/Restaurant_Review-g187451-d1001757-Reviews-Bellavista-Gijon_Asturias.html",
     "nombre": "Bellavista",
     "precio": "$$$",
     "direccion": "Avenida de José García Bernardo, 256, 33203 Gijón, Asturias, España",
@@ -121,8 +121,8 @@
   },
   {
     "id": "casa-zabala",
-    "tiposCocina": ["Pescados y mariscos"],
-    "fuenteCocina": "https://www.guiarepsol.com/es/fichas/solete/antiguo-zabala-327459/",
+    "tiposCocina": ["Marisco", "Mediterránea"],
+    "fuenteCocina": "https://www.tripadvisor.es/Restaurant_Review-g187451-d985195-Reviews-Restaurante_Antiguo_Zabala-Gijon_Asturias.html",
     "nombre": "Casa Zabala",
     "precio": "$$$",
     "direccion": "Calle Vizconde de Campo Grande, 2, Gijón, Asturias, España",
@@ -141,8 +141,8 @@
   },
   {
     "id": "el-recetario-de-alex-sampedro",
-    "tiposCocina": ["De mercado", "De autor"],
-    "fuenteCocina": "https://guide.michelin.com/mx/es/principado-de-asturias/gijon/restaurante/el-recetario",
+    "tiposCocina": ["Mediterránea", "Europea"],
+    "fuenteCocina": "https://www.tripadvisor.es/Restaurant_Review-g187451-d12633030-Reviews-El_Recetario_de_Alex_Sampedro-Gijon_Asturias.html",
     "nombre": "El Recetario de Álex Sampedro",
     "precio": "$$",
     "direccion": "Calle Trinidad, 1, 33201 Gijón, Asturias, España",
@@ -161,8 +161,8 @@
   },
   {
     "id": "el-pedreru",
-    "tiposCocina": ["Asturiana", "Tapas y raciones"],
-    "fuenteCocina": "https://lallinguallambiona.com/2024/05/21/de-sidras-por-gijon-el-pedreru/",
+    "tiposCocina": ["Marisco", "Española"],
+    "fuenteCocina": "https://www.tripadvisor.es/Restaurant_Review-g187451-d5000196-Reviews-Sidreria_El_Pedreru-Gijon_Asturias.html",
     "nombre": "El Pedreru",
     "precio": "$$",
     "direccion": "Calle Garcilaso de la Vega, 6, 33202 Gijón, Asturias, España",
@@ -181,8 +181,8 @@
   },
   {
     "id": "el-cruce",
-    "tiposCocina": ["Asturiana", "Tapas y raciones"],
-    "fuenteCocina": "https://www.restaurantelcruce.com/",
+    "tiposCocina": ["Mediterránea", "Europea"],
+    "fuenteCocina": "https://www.tripadvisor.es/Restaurant_Review-g3376948-d9802783-Reviews-El_Cruce_Restaurant-Deva_Gijon_Asturias.html",
     "nombre": "El Cruce",
     "precio": "$$",
     "direccion": "Carretera de Deva, 8, La Pontica, Gijón, Asturias, España",
@@ -221,8 +221,8 @@
   },
   {
     "id": "sancho-la-merced",
-    "tiposCocina": ["Carnes y parrilla"],
-    "fuenteCocina": "https://www.mesonsancho.com/sancho-la-merced",
+    "tiposCocina": ["Española"],
+    "fuenteCocina": "https://www.tripadvisor.es/Restaurant_Review-g187451-d21198517-Reviews-Sancho_la_Merced-Gijon_Asturias.html",
     "nombre": "Sancho La Merced",
     "precio": "$$",
     "direccion": "Calle de la Merced, 33, 33201 Gijón, Asturias, España",
@@ -241,8 +241,8 @@
   },
   {
     "id": "llumbre",
-    "tiposCocina": ["De mercado", "Carnes y parrilla"],
-    "fuenteCocina": "https://www.llumbre.es/el-restaurante",
+    "tiposCocina": ["Mediterránea", "Española"],
+    "fuenteCocina": "https://www.tripadvisor.es/Restaurant_Review-g187451-d8586344-Reviews-Llumbre-Gijon_Asturias.html",
     "nombre": "Llumbre",
     "precio": "$$$",
     "direccion": "Calle Evaristo Valle, 1, Gijón, Asturias, España",
@@ -262,7 +262,7 @@
   {
     "id": "carbone",
     "tiposCocina": ["Italiana"],
-    "fuenteCocina": "https://carbonegijon.com/",
+    "fuenteCocina": "https://www.tripadvisor.es/Restaurant_Review-g187451-d25198186-Reviews-Carbone-Gijon_Asturias.html",
     "nombre": "Carbone",
     "precio": "$$",
     "direccion": "Calle Muelle de Oriente, 2, 33201 Gijón, Asturias, España",
@@ -281,8 +281,8 @@
   },
   {
     "id": "boccalino",
-    "tiposCocina": ["Italiana"],
-    "fuenteCocina": "https://bocallinocapua.es/",
+    "tiposCocina": ["Italiana", "Pizza"],
+    "fuenteCocina": "https://www.tripadvisor.es/Restaurant_Review-g187451-d14952402-Reviews-Boccalino_Capua-Gijon_Asturias.html",
     "nombre": "Boccalino",
     "precio": "$$",
     "direccion": "Calle Capua, 14, 33202 Gijón, Asturias, España",
@@ -301,7 +301,7 @@
   },
   {
     "id": "la-dona",
-    "tiposCocina": ["Mexicana"],
+    "tiposCocina": ["Mexicana", "Latina"],
     "fuenteCocina": "https://www.tripadvisor.es/Restaurant_Review-g187451-d12934085-Reviews-La_Dona_Gastronomia_Mexicana-Gijon_Asturias.html",
     "nombre": "La Doña",
     "precio": "$$",
@@ -321,8 +321,8 @@
   },
   {
     "id": "gloria",
-    "tiposCocina": ["Asturiana", "De mercado"],
-    "fuenteCocina": "https://www.guiarepsol.com/es/fichas/restaurante/gloria-11662/",
+    "tiposCocina": ["Mediterránea", "Europea"],
+    "fuenteCocina": "https://www.tripadvisor.es/Restaurant_Review-g187451-d10375673-Reviews-Gloria_Gijon-Gijon_Asturias.html",
     "nombre": "Gloria",
     "precio": "$$",
     "direccion": "Plaza Florencio Rodríguez, 3, 33206 Gijón, Asturias, España",
@@ -341,8 +341,8 @@
   },
   {
     "id": "la-cacharreria",
-    "tiposCocina": ["Fusión", "Asturiana", "Asiática"],
-    "fuenteCocina": "https://www.lacacharreriagijon.com/",
+    "tiposCocina": ["Fusión", "De autor"],
+    "fuenteCocina": "Autor",
     "nombre": "La Cacharrería",
     "precio": "$$",
     "direccion": "Calle Uría, 9, 33202 Gijón, Asturias, España",
@@ -361,8 +361,8 @@
   },
   {
     "id": "kausa",
-    "tiposCocina": ["Fusión", "Peruana", "Japonesa"],
-    "fuenteCocina": "https://kausataberna.com/",
+    "tiposCocina": ["Japonesa", "Peruana"],
+    "fuenteCocina": "https://www.tripadvisor.es/Restaurant_Review-g187451-d23977147-Reviews-Kausa_Taberna-Gijon_Asturias.html",
     "nombre": "Kausa",
     "precio": "$$",
     "direccion": "Calle Santa Doradía, 5, Gijón, Asturias, España",
@@ -381,8 +381,8 @@
   },
   {
     "id": "casa-gabriel",
-    "tiposCocina": ["Pescados y mariscos"],
-    "fuenteCocina": "https://www.salir.com/casa-gabriel-gijon-neg-131158.html",
+    "tiposCocina": ["Marisco", "Mediterránea"],
+    "fuenteCocina": "https://www.tripadvisor.es/Restaurant_Review-g187451-d7710662-Reviews-Bar_Casa_Gabriel-Gijon_Asturias.html",
     "nombre": "Casa Gabriel",
     "precio": "$$$",
     "direccion": "Calle Fernando Villaamil, 3, 33202 Gijón, Asturias, España",
@@ -399,8 +399,8 @@
   },
   {
     "id": "vicente-crespo",
-    "tiposCocina": ["De mercado", "De autor"],
-    "fuenteCocina": "https://www.restaurantevcrespo.es/sobre-nosotros/",
+    "tiposCocina": ["Marisco", "Mediterránea"],
+    "fuenteCocina": "https://www.tripadvisor.es/Restaurant_Review-g187451-d1001674-Reviews-V_Crespo-Gijon_Asturias.html",
     "nombre": "Vicente Crespo",
     "precio": "$$$",
     "direccion": "Calle Periodista Adeflor, 3, 33205 Gijón, Asturias, España",
@@ -416,5 +416,99 @@
     "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=810&tipo=JSON",
     "fechaVerificacion": "2026-12-11",
     "fuentePrecio": "Estimación del catálogo original del autor"
+  },
+  {
+    "id": "restaurante-trasiego",
+    "tiposCocina": [
+      "Mediterránea"
+    ],
+    "fuenteCocina": "Autor",
+    "nombre": "Restaurante Trasiego",
+    "precio": "$",
+    "precioMaximo": "$$",
+    "fuentePrecio": "Estimación del autor",
+    "direccion": "Calle Santa Doradía, 2, 33202 Gijón, Asturias, España",
+    "platos": [
+      "Menú del día",
+      "Mejillones tigre",
+      "Huevos con jamón"
+    ],
+    "estrellas": 4,
+    "latitud": 43.53903916819632,
+    "longitud": -5.657435463452544,
+    "fuenteDireccion": "https://www.tripadvisor.es/Restaurant_Review-g187451-d1001705-Reviews-Restaurante_Trasiego-Gijon_Asturias.html",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=33&tipo=JSON",
+    "fechaVerificacion": "2026-12-14"
+  },
+  {
+    "id": "casa-jamino",
+    "tiposCocina": [
+      "Casera",
+      "Asturiana"
+    ],
+    "fuenteCocina": "Autor",
+    "nombre": "Casa Jamino",
+    "precio": "$",
+    "precioMaximo": "$$",
+    "fuentePrecio": "Estimación del autor",
+    "direccion": "Avenida del Profesor Pérez Pimentel, 1129, Somió, Gijón, Asturias, España",
+    "platos": [
+      "Fritos de pixín",
+      "Plato de la abuela",
+      "Tacos de bonito al ajillo (en temporada)"
+    ],
+    "estrellas": 5,
+    "latitud": 43.534018744697015,
+    "longitud": -5.621419652411693,
+    "fuenteDireccion": "https://es.restaurantguru.com/Casa-Jamino-Gijon",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=33&tipo=JSON",
+    "fechaVerificacion": "2026-12-14"
+  },
+  {
+    "id": "restaurante-vinao",
+    "tiposCocina": [
+      "Mediterránea",
+      "Asturiana"
+    ],
+    "fuenteCocina": "Autor",
+    "nombre": "Restaurante Viñao",
+    "precio": "$$",
+    "precioMaximo": "$$$",
+    "fuentePrecio": "Estimación del autor",
+    "direccion": "Camín de Viñao, 96, Castiello de Bernueces, 33394 Gijón, Asturias, España",
+    "platos": [
+      "Fabada asturiana",
+      "Arroces (por encargo)",
+      "Pescados al horno"
+    ],
+    "estrellas": 5,
+    "latitud": 43.524313460252664,
+    "longitud": -5.640481731079263,
+    "fuenteDireccion": "https://www.tripadvisor.es/Restaurant_Review-g187451-d1001679-Reviews-Restaurante_Vinao-Gijon_Asturias.html",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=33&tipo=JSON",
+    "fechaVerificacion": "2026-12-14"
+  },
+  {
+    "id": "el-medio-lleno",
+    "tiposCocina": [
+      "De autor"
+    ],
+    "fuenteCocina": "Autor",
+    "nombre": "El Medio Lleno",
+    "precio": "$$",
+    "precioMaximo": "$$$",
+    "fuentePrecio": "Estimación del autor",
+    "direccion": "Calle Corín Tellado, 2, bajo, 33206 Gijón, Asturias, España",
+    "platos": [
+      "Jamón Ibérico al corte",
+      "Tortilla vaga de pulpo",
+      "Roast Beef"
+    ],
+    "estrellas": 4,
+    "latitud": 43.528480693393206,
+    "longitud": -5.641175585868523,
+    "fuenteDireccion": "https://www.elmediolleno.com/contacto",
+    "fuenteCoordenadas": "https://opendata.gijon.es/descargar.php?id=33&tipo=JSON",
+    "fechaVerificacion": "2026-12-14"
   }
 ]

@@ -4,6 +4,7 @@ export interface Restaurante {
   id: string;
   nombre: string;
   precio: Precio;
+  precioMaximo?: NonNullable<Precio>;
   direccion: string;
   platos: string[];
   tiposCocina?: string[];
@@ -37,6 +38,15 @@ export function validate(data: unknown): Restaurante[] {
     };
     requireField(hasText(row.nombre) && hasText(row.direccion), "nombre y dirección");
     requireField(prices.includes(row.precio), "precio");
+    if (row.precioMaximo !== undefined) {
+      requireField(
+        row.precio !== null &&
+          row.precioMaximo !== null &&
+          prices.includes(row.precioMaximo) &&
+          row.precioMaximo.length > row.precio.length,
+        "precio máximo",
+      );
+    }
     requireField(Array.isArray(row.platos) && row.platos.every(hasText), "platos");
     if (row.tiposCocina !== undefined || row.fuenteCocina !== undefined) {
       requireField(
@@ -60,6 +70,7 @@ export function validate(data: unknown): Restaurante[] {
       requireField(row[key] === undefined || hasText(row[key]), key);
     }
     for (const key of ["fuenteCoordenadas", "fuenteDireccion", "fuenteCocina"]) {
+      if (key === "fuenteCocina" && row[key] === "Autor") continue;
       requireField(
         row[key] === undefined ||
           (URL.canParse(row[key]) && /^https?:$/.test(new URL(row[key]).protocol)),

@@ -1,6 +1,6 @@
 # Verificación del catálogo
 
-Restaurantes: 21. Pendientes de ubicar: 0.
+Restaurantes: 25. Pendientes de ubicar: 0.
 
 | Restaurante | Dirección | Ubicación | Fecha |
 |---|---|---|---|
@@ -25,5 +25,9 @@ Restaurantes: 21. Pendientes de ubicar: 0.
 | Kausa | [Contrastada](https://kausataberna.com/) | [Coordenadas](https://opendata.gijon.es/descargar.php?id=33&tipo=JSON) | 2026-12-11 |
 | Casa Gabriel | [Contrastada](https://restaurantesengijon.com/sitio/casa-gabriel-2/) | [Coordenadas](https://opendata.gijon.es/descargar.php?id=33&tipo=JSON) | 2026-12-11 |
 | Vicente Crespo | [Contrastada](https://opendata.gijon.es/descargar.php?id=810&tipo=JSON) | [Coordenadas](https://opendata.gijon.es/descargar.php?id=810&tipo=JSON) | 2026-12-11 |
+| Restaurante Trasiego | [Contrastada](https://www.tripadvisor.es/Restaurant_Review-g187451-d1001705-Reviews-Restaurante_Trasiego-Gijon_Asturias.html) | [Coordenadas](https://opendata.gijon.es/descargar.php?id=33&tipo=JSON) | 2026-12-14 |
+| Casa Jamino | [Contrastada](https://es.restaurantguru.com/Casa-Jamino-Gijon) | [Coordenadas](https://opendata.gijon.es/descargar.php?id=33&tipo=JSON) | 2026-12-14 |
+| Restaurante Viñao | [Contrastada](https://www.tripadvisor.es/Restaurant_Review-g187451-d1001679-Reviews-Restaurante_Vinao-Gijon_Asturias.html) | [Coordenadas](https://opendata.gijon.es/descargar.php?id=33&tipo=JSON) | 2026-12-14 |
+| El Medio Lleno | [Contrastada](https://www.elmediolleno.com/contacto) | [Coordenadas](https://opendata.gijon.es/descargar.php?id=33&tipo=JSON) | 2026-12-14 |
 
 Los precios del catálogo original son estimaciones del autor pendientes de revisión con cartas vigentes. Las puntuaciones y recomendaciones son personales.
